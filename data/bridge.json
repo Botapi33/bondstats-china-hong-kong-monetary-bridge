@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T08:03:01.417Z",
+  "generatedAt": "2026-12-30T17:10:26.108Z",
   "status": "live",
   "title": "BondStats China–Hong Kong Monetary Bridge",
   "methodology": "BS-MBPI v1",
   "current": {
     "asOf": "2026-11-30",
-    "pressureIndex": 58.4,
+    "pressureIndex": 58.3,
     "usdHkd": 7.8309999999999995,
     "cnyHkd": 1.17695,
     "cnyUsd": 0.150294,
@@ -18,8 +18,8 @@
     "cnyHkdChange20d": 0.09,
     "signals": {
       "peg": 62,
-      "funding": 86.3,
-      "liquidity": 17,
+      "funding": 86,
+      "liquidity": 16.8,
       "rmbFacility": 93,
       "fxMomentum": 8.7
     }
@@ -31,11 +31,11 @@
     },
     {
       "date": "2025-09-11",
-      "pressureIndex": 52.1
+      "pressureIndex": 52
     },
     {
       "date": "2025-09-12",
-      "pressureIndex": 57.4
+      "pressureIndex": 57.3
     },
     {
       "date": "2025-09-15",
@@ -47,11 +47,11 @@
     },
     {
       "date": "2025-09-17",
-      "pressureIndex": 57.5
+      "pressureIndex": 57.4
     },
     {
       "date": "2025-09-18",
-      "pressureIndex": 59.9
+      "pressureIndex": 59.8
     },
     {
       "date": "2025-09-19",
@@ -59,15 +59,15 @@
     },
     {
       "date": "2025-09-22",
-      "pressureIndex": 60.3
+      "pressureIndex": 60.2
     },
     {
       "date": "2025-09-23",
-      "pressureIndex": 56.5
+      "pressureIndex": 56.4
     },
     {
       "date": "2025-09-25",
-      "pressureIndex": 49.9
+      "pressureIndex": 49.8
     },
     {
       "date": "2025-09-26",
@@ -79,15 +79,15 @@
     },
     {
       "date": "2025-09-30",
-      "pressureIndex": 53
+      "pressureIndex": 52.9
     },
     {
       "date": "2025-10-02",
-      "pressureIndex": 45.6
+      "pressureIndex": 45.5
     },
     {
       "date": "2025-10-03",
-      "pressureIndex": 44.1
+      "pressureIndex": 44
     },
     {
       "date": "2025-10-06",
@@ -95,7 +95,7 @@
     },
     {
       "date": "2025-10-08",
-      "pressureIndex": 44.1
+      "pressureIndex": 44
     },
     {
       "date": "2025-10-09",
@@ -103,11 +103,11 @@
     },
     {
       "date": "2025-10-10",
-      "pressureIndex": 53.5
+      "pressureIndex": 53.4
     },
     {
       "date": "2025-10-13",
-      "pressureIndex": 46.9
+      "pressureIndex": 46.8
     },
     {
       "date": "2025-10-14",
@@ -119,23 +119,23 @@
     },
     {
       "date": "2025-10-16",
-      "pressureIndex": 49.8
+      "pressureIndex": 49.7
     },
     {
       "date": "2025-10-17",
-      "pressureIndex": 59.1
+      "pressureIndex": 59
     },
     {
       "date": "2025-10-20",
-      "pressureIndex": 56.6
+      "pressureIndex": 56.5
     },
     {
       "date": "2025-10-21",
-      "pressureIndex": 59.6
+      "pressureIndex": 59.5
     },
     {
       "date": "2025-10-22",
-      "pressureIndex": 51.5
+      "pressureIndex": 51.4
     },
     {
       "date": "2025-10-23",
@@ -143,7 +143,7 @@
     },
     {
       "date": "2025-10-24",
-      "pressureIndex": 53.5
+      "pressureIndex": 53.4
     },
     {
       "date": "2025-10-27",
@@ -155,15 +155,15 @@
     },
     {
       "date": "2025-10-30",
-      "pressureIndex": 49.9
+      "pressureIndex": 49.8
     },
     {
       "date": "2025-10-31",
-      "pressureIndex": 62.4
+      "pressureIndex": 62.3
     },
     {
       "date": "2025-11-03",
-      "pressureIndex": 52.6
+      "pressureIndex": 52.5
     },
     {
       "date": "2025-11-04",
@@ -183,19 +183,19 @@
     },
     {
       "date": "2025-11-10",
-      "pressureIndex": 48.2
+      "pressureIndex": 48.1
     },
     {
       "date": "2025-11-11",
-      "pressureIndex": 46.1
+      "pressureIndex": 46
     },
     {
       "date": "2025-11-12",
-      "pressureIndex": 60
+      "pressureIndex": 59.9
     },
     {
       "date": "2025-11-13",
-      "pressureIndex": 56.8
+      "pressureIndex": 56.7
     },
     {
       "date": "2025-11-14",
@@ -211,23 +211,23 @@
     },
     {
       "date": "2025-11-19",
-      "pressureIndex": 29.3
+      "pressureIndex": 29.2
     },
     {
       "date": "2025-11-20",
-      "pressureIndex": 23.9
+      "pressureIndex": 23.8
     },
     {
       "date": "2025-11-21",
-      "pressureIndex": 24
+      "pressureIndex": 23.9
     },
     {
       "date": "2025-11-24",
-      "pressureIndex": 37.1
+      "pressureIndex": 37
     },
     {
       "date": "2025-11-25",
-      "pressureIndex": 45
+      "pressureIndex": 44.9
     },
     {
       "date": "2025-11-26",
@@ -235,7 +235,7 @@
     },
     {
       "date": "2025-11-27",
-      "pressureIndex": 54.6
+      "pressureIndex": 54.5
     },
     {
       "date": "2025-11-28",
@@ -243,11 +243,11 @@
     },
     {
       "date": "2025-12-01",
-      "pressureIndex": 47.2
+      "pressureIndex": 47.1
     },
     {
       "date": "2025-12-02",
-      "pressureIndex": 43.4
+      "pressureIndex": 43.3
     },
     {
       "date": "2025-12-03",
@@ -255,7 +255,7 @@
     },
     {
       "date": "2025-12-04",
-      "pressureIndex": 61.2
+      "pressureIndex": 61.1
     },
     {
       "date": "2025-12-05",
@@ -263,11 +263,11 @@
     },
     {
       "date": "2025-12-08",
-      "pressureIndex": 65.4
+      "pressureIndex": 65.3
     },
     {
       "date": "2025-12-09",
-      "pressureIndex": 64.4
+      "pressureIndex": 64.3
     },
     {
       "date": "2025-12-10",
@@ -275,15 +275,15 @@
     },
     {
       "date": "2025-12-11",
-      "pressureIndex": 64.4
+      "pressureIndex": 64.3
     },
     {
       "date": "2025-12-12",
-      "pressureIndex": 63.1
+      "pressureIndex": 63
     },
     {
       "date": "2025-12-15",
-      "pressureIndex": 63.4
+      "pressureIndex": 63.3
     },
     {
       "date": "2025-12-16",
@@ -299,7 +299,7 @@
     },
     {
       "date": "2025-12-19",
-      "pressureIndex": 64.5
+      "pressureIndex": 64.4
     },
     {
       "date": "2025-12-22",
@@ -307,11 +307,11 @@
     },
     {
       "date": "2025-12-23",
-      "pressureIndex": 63.4
+      "pressureIndex": 63.3
     },
     {
       "date": "2025-12-24",
-      "pressureIndex": 71.7
+      "pressureIndex": 71.6
     },
     {
       "date": "2025-12-29",
@@ -319,15 +319,15 @@
     },
     {
       "date": "2025-12-30",
-      "pressureIndex": 71.2
+      "pressureIndex": 71.1
     },
     {
       "date": "2025-12-31",
-      "pressureIndex": 56.5
+      "pressureIndex": 56.4
     },
     {
       "date": "2026-01-02",
-      "pressureIndex": 39.9
+      "pressureIndex": 39.8
     },
     {
       "date": "2026-01-05",
@@ -343,19 +343,19 @@
     },
     {
       "date": "2026-01-08",
-      "pressureIndex": 48.7
+      "pressureIndex": 48.6
     },
     {
       "date": "2026-01-09",
-      "pressureIndex": 54.5
+      "pressureIndex": 54.4
     },
     {
       "date": "2026-01-12",
-      "pressureIndex": 55.5
+      "pressureIndex": 55.4
     },
     {
       "date": "2026-01-13",
-      "pressureIndex": 50.5
+      "pressureIndex": 50.4
     },
     {
       "date": "2026-01-14",
@@ -371,31 +371,31 @@
     },
     {
       "date": "2026-01-19",
-      "pressureIndex": 40.4
+      "pressureIndex": 40.3
     },
     {
       "date": "2026-01-20",
-      "pressureIndex": 48.6
+      "pressureIndex": 48.5
     },
     {
       "date": "2026-01-21",
-      "pressureIndex": 45.3
+      "pressureIndex": 45.2
     },
     {
       "date": "2026-01-22",
-      "pressureIndex": 56.5
+      "pressureIndex": 56.4
     },
     {
       "date": "2026-01-23",
-      "pressureIndex": 50.3
+      "pressureIndex": 50.2
     },
     {
       "date": "2026-01-26",
-      "pressureIndex": 43.8
+      "pressureIndex": 43.7
     },
     {
       "date": "2026-01-27",
-      "pressureIndex": 42.2
+      "pressureIndex": 42.1
     },
     {
       "date": "2026-01-28",
@@ -411,23 +411,23 @@
     },
     {
       "date": "2026-02-02",
-      "pressureIndex": 50.5
+      "pressureIndex": 50.4
     },
     {
       "date": "2026-02-03",
-      "pressureIndex": 47.1
+      "pressureIndex": 47
     },
     {
       "date": "2026-02-04",
-      "pressureIndex": 56.9
+      "pressureIndex": 56.8
     },
     {
       "date": "2026-02-05",
-      "pressureIndex": 51.4
+      "pressureIndex": 51.3
     },
     {
       "date": "2026-02-06",
-      "pressureIndex": 50.1
+      "pressureIndex": 50
     },
     {
       "date": "2026-02-09",
@@ -435,11 +435,11 @@
     },
     {
       "date": "2026-02-10",
-      "pressureIndex": 57.3
+      "pressureIndex": 57.2
     },
     {
       "date": "2026-02-11",
-      "pressureIndex": 55.8
+      "pressureIndex": 55.7
     },
     {
       "date": "2026-02-12",
@@ -447,11 +447,11 @@
     },
     {
       "date": "2026-02-13",
-      "pressureIndex": 57.1
+      "pressureIndex": 57
     },
     {
       "date": "2026-02-16",
-      "pressureIndex": 30.2
+      "pressureIndex": 30.1
     },
     {
       "date": "2026-02-20",
@@ -459,15 +459,15 @@
     },
     {
       "date": "2026-02-23",
-      "pressureIndex": 45.2
+      "pressureIndex": 45.1
     },
     {
       "date": "2026-02-24",
-      "pressureIndex": 59
+      "pressureIndex": 58.9
     },
     {
       "date": "2026-02-25",
-      "pressureIndex": 54.4
+      "pressureIndex": 54.3
     },
     {
       "date": "2026-02-26",
@@ -475,7 +475,7 @@
     },
     {
       "date": "2026-02-27",
-      "pressureIndex": 61.5
+      "pressureIndex": 61.4
     },
     {
       "date": "2026-03-02",
@@ -491,11 +491,11 @@
     },
     {
       "date": "2026-03-05",
-      "pressureIndex": 46.9
+      "pressureIndex": 46.8
     },
     {
       "date": "2026-03-06",
-      "pressureIndex": 53.9
+      "pressureIndex": 53.8
     },
     {
       "date": "2026-03-09",
@@ -507,31 +507,31 @@
     },
     {
       "date": "2026-03-11",
-      "pressureIndex": 55
+      "pressureIndex": 54.9
     },
     {
       "date": "2026-03-12",
-      "pressureIndex": 59.2
+      "pressureIndex": 59.1
     },
     {
       "date": "2026-03-13",
-      "pressureIndex": 57.2
+      "pressureIndex": 57.1
     },
     {
       "date": "2026-03-16",
-      "pressureIndex": 56.3
+      "pressureIndex": 56.2
     },
     {
       "date": "2026-03-17",
-      "pressureIndex": 44
+      "pressureIndex": 43.9
     },
     {
       "date": "2026-03-18",
-      "pressureIndex": 66.1
+      "pressureIndex": 66
     },
     {
       "date": "2026-03-19",
-      "pressureIndex": 58.4
+      "pressureIndex": 58.3
     },
     {
       "date": "2026-03-20",
@@ -539,11 +539,11 @@
     },
     {
       "date": "2026-03-23",
-      "pressureIndex": 49.8
+      "pressureIndex": 49.7
     },
     {
       "date": "2026-03-24",
-      "pressureIndex": 59
+      "pressureIndex": 58.9
     },
     {
       "date": "2026-03-25",
@@ -551,15 +551,15 @@
     },
     {
       "date": "2026-03-26",
-      "pressureIndex": 44.7
+      "pressureIndex": 44.6
     },
     {
       "date": "2026-03-27",
-      "pressureIndex": 64
+      "pressureIndex": 63.9
     },
     {
       "date": "2026-03-30",
-      "pressureIndex": 57.6
+      "pressureIndex": 57.5
     },
     {
       "date": "2026-03-31",
@@ -567,7 +567,7 @@
     },
     {
       "date": "2026-04-01",
-      "pressureIndex": 58.9
+      "pressureIndex": 58.8
     },
     {
       "date": "2026-04-02",
@@ -575,7 +575,7 @@
     },
     {
       "date": "2026-04-08",
-      "pressureIndex": 55.7
+      "pressureIndex": 55.6
     },
     {
       "date": "2026-04-09",
@@ -595,27 +595,27 @@
     },
     {
       "date": "2026-04-15",
-      "pressureIndex": 64.7
+      "pressureIndex": 64.6
     },
     {
       "date": "2026-04-16",
-      "pressureIndex": 57.2
+      "pressureIndex": 57.1
     },
     {
       "date": "2026-04-17",
-      "pressureIndex": 53.7
+      "pressureIndex": 53.6
     },
     {
       "date": "2026-04-20",
-      "pressureIndex": 64.4
+      "pressureIndex": 64.3
     },
     {
       "date": "2026-04-21",
-      "pressureIndex": 59.6
+      "pressureIndex": 59.5
     },
     {
       "date": "2026-04-22",
-      "pressureIndex": 56.9
+      "pressureIndex": 56.8
     },
     {
       "date": "2026-04-23",
@@ -627,7 +627,7 @@
     },
     {
       "date": "2026-04-27",
-      "pressureIndex": 70.7
+      "pressureIndex": 70.6
     },
     {
       "date": "2026-04-28",
@@ -635,7 +635,7 @@
     },
     {
       "date": "2026-04-29",
-      "pressureIndex": 68.5
+      "pressureIndex": 68.4
     },
     {
       "date": "2026-04-30",
@@ -643,23 +643,23 @@
     },
     {
       "date": "2026-05-04",
-      "pressureIndex": 47.1
+      "pressureIndex": 47
     },
     {
       "date": "2026-05-05",
-      "pressureIndex": 47.9
+      "pressureIndex": 47.8
     },
     {
       "date": "2026-05-06",
-      "pressureIndex": 59.1
+      "pressureIndex": 59
     },
     {
       "date": "2026-05-07",
-      "pressureIndex": 57
+      "pressureIndex": 56.9
     },
     {
       "date": "2026-05-08",
-      "pressureIndex": 51.1
+      "pressureIndex": 51
     },
     {
       "date": "2026-05-11",
@@ -667,7 +667,7 @@
     },
     {
       "date": "2026-05-12",
-      "pressureIndex": 63.8
+      "pressureIndex": 63.7
     },
     {
       "date": "2026-05-13",
@@ -675,15 +675,15 @@
     },
     {
       "date": "2026-05-14",
-      "pressureIndex": 53.8
+      "pressureIndex": 53.7
     },
     {
       "date": "2026-05-15",
-      "pressureIndex": 49.9
+      "pressureIndex": 49.8
     },
     {
       "date": "2026-05-18",
-      "pressureIndex": 59.9
+      "pressureIndex": 59.8
     },
     {
       "date": "2026-05-19",
@@ -695,7 +695,7 @@
     },
     {
       "date": "2026-05-21",
-      "pressureIndex": 56.6
+      "pressureIndex": 56.5
     },
     {
       "date": "2026-05-22",
@@ -707,19 +707,19 @@
     },
     {
       "date": "2026-05-27",
-      "pressureIndex": 58.9
+      "pressureIndex": 58.8
     },
     {
       "date": "2026-05-28",
-      "pressureIndex": 60.2
+      "pressureIndex": 60.1
     },
     {
       "date": "2026-05-29",
-      "pressureIndex": 55.4
+      "pressureIndex": 55.3
     },
     {
       "date": "2026-06-01",
-      "pressureIndex": 57.5
+      "pressureIndex": 57.4
     },
     {
       "date": "2026-06-02",
@@ -735,15 +735,15 @@
     },
     {
       "date": "2026-06-05",
-      "pressureIndex": 62.5
+      "pressureIndex": 62.4
     },
     {
       "date": "2026-06-08",
-      "pressureIndex": 43.7
+      "pressureIndex": 43.6
     },
     {
       "date": "2026-06-09",
-      "pressureIndex": 56.6
+      "pressureIndex": 56.5
     },
     {
       "date": "2026-06-10",
@@ -755,19 +755,19 @@
     },
     {
       "date": "2026-06-12",
-      "pressureIndex": 66.1
+      "pressureIndex": 66
     },
     {
       "date": "2026-06-15",
-      "pressureIndex": 62.9
+      "pressureIndex": 62.8
     },
     {
       "date": "2026-06-16",
-      "pressureIndex": 74.6
+      "pressureIndex": 74.5
     },
     {
       "date": "2026-06-17",
-      "pressureIndex": 76.7
+      "pressureIndex": 76.6
     },
     {
       "date": "2026-06-18",
@@ -775,7 +775,7 @@
     },
     {
       "date": "2026-06-22",
-      "pressureIndex": 73.8
+      "pressureIndex": 73.7
     },
     {
       "date": "2026-06-23",
@@ -791,15 +791,15 @@
     },
     {
       "date": "2026-06-26",
-      "pressureIndex": 75.4
+      "pressureIndex": 75.3
     },
     {
       "date": "2026-06-29",
-      "pressureIndex": 63.8
+      "pressureIndex": 63.7
     },
     {
       "date": "2026-06-30",
-      "pressureIndex": 68.7
+      "pressureIndex": 68.6
     },
     {
       "date": "2026-07-02",
@@ -807,11 +807,11 @@
     },
     {
       "date": "2026-07-03",
-      "pressureIndex": 51.5
+      "pressureIndex": 51.4
     },
     {
       "date": "2026-07-06",
-      "pressureIndex": 51.1
+      "pressureIndex": 51
     },
     {
       "date": "2026-07-07",
@@ -819,15 +819,15 @@
     },
     {
       "date": "2026-07-08",
-      "pressureIndex": 46.2
+      "pressureIndex": 46.1
     },
     {
       "date": "2026-07-09",
-      "pressureIndex": 63.4
+      "pressureIndex": 63.3
     },
     {
       "date": "2026-07-10",
-      "pressureIndex": 53.9
+      "pressureIndex": 53.8
     },
     {
       "date": "2026-07-13",
@@ -835,7 +835,7 @@
     },
     {
       "date": "2026-07-14",
-      "pressureIndex": 62.1
+      "pressureIndex": 62
     },
     {
       "date": "2026-07-15",
@@ -843,7 +843,7 @@
     },
     {
       "date": "2026-07-16",
-      "pressureIndex": 64.7
+      "pressureIndex": 64.6
     },
     {
       "date": "2026-07-17",
@@ -863,7 +863,7 @@
     },
     {
       "date": "2026-07-23",
-      "pressureIndex": 57.9
+      "pressureIndex": 57.8
     },
     {
       "date": "2026-07-24",
@@ -883,11 +883,11 @@
     },
     {
       "date": "2026-07-30",
-      "pressureIndex": 62.8
+      "pressureIndex": 62.7
     },
     {
       "date": "2026-07-31",
-      "pressureIndex": 58.1
+      "pressureIndex": 58
     },
     {
       "date": "2026-08-03",
@@ -895,7 +895,7 @@
     },
     {
       "date": "2026-08-04",
-      "pressureIndex": 50.6
+      "pressureIndex": 50.5
     },
     {
       "date": "2026-08-05",
@@ -907,7 +907,7 @@
     },
     {
       "date": "2026-08-07",
-      "pressureIndex": 52.6
+      "pressureIndex": 52.5
     },
     {
       "date": "2026-08-10",
@@ -919,7 +919,7 @@
     },
     {
       "date": "2026-08-12",
-      "pressureIndex": 54.2
+      "pressureIndex": 54.1
     },
     {
       "date": "2026-08-13",
@@ -935,15 +935,15 @@
     },
     {
       "date": "2026-08-18",
-      "pressureIndex": 54
+      "pressureIndex": 53.9
     },
     {
       "date": "2026-08-19",
-      "pressureIndex": 58.4
+      "pressureIndex": 58.3
     },
     {
       "date": "2026-08-20",
-      "pressureIndex": 71.4
+      "pressureIndex": 71.3
     },
     {
       "date": "2026-08-21",
@@ -951,11 +951,11 @@
     },
     {
       "date": "2026-08-24",
-      "pressureIndex": 49.1
+      "pressureIndex": 49
     },
     {
       "date": "2026-08-25",
-      "pressureIndex": 55.2
+      "pressureIndex": 55.1
     },
     {
       "date": "2026-08-26",
@@ -963,15 +963,15 @@
     },
     {
       "date": "2026-08-27",
-      "pressureIndex": 52.1
+      "pressureIndex": 52
     },
     {
       "date": "2026-08-28",
-      "pressureIndex": 57.1
+      "pressureIndex": 57
     },
     {
       "date": "2026-08-31",
-      "pressureIndex": 62.4
+      "pressureIndex": 62.3
     },
     {
       "date": "2026-09-01",
@@ -979,11 +979,11 @@
     },
     {
       "date": "2026-09-02",
-      "pressureIndex": 66.7
+      "pressureIndex": 66.6
     },
     {
       "date": "2026-09-03",
-      "pressureIndex": 61.1
+      "pressureIndex": 61
     },
     {
       "date": "2026-09-04",
@@ -991,7 +991,7 @@
     },
     {
       "date": "2026-09-07",
-      "pressureIndex": 63.3
+      "pressureIndex": 63.2
     },
     {
       "date": "2026-09-08",
@@ -1003,7 +1003,7 @@
     },
     {
       "date": "2026-09-10",
-      "pressureIndex": 65.8
+      "pressureIndex": 65.7
     },
     {
       "date": "2026-09-11",
@@ -1019,15 +1019,15 @@
     },
     {
       "date": "2026-09-16",
-      "pressureIndex": 55.3
+      "pressureIndex": 55.2
     },
     {
       "date": "2026-09-17",
-      "pressureIndex": 63.9
+      "pressureIndex": 63.8
     },
     {
       "date": "2026-09-18",
-      "pressureIndex": 64.5
+      "pressureIndex": 64.4
     },
     {
       "date": "2026-09-21",
@@ -1035,7 +1035,7 @@
     },
     {
       "date": "2026-09-22",
-      "pressureIndex": 64.5
+      "pressureIndex": 64.4
     },
     {
       "date": "2026-09-23",
@@ -1043,15 +1043,15 @@
     },
     {
       "date": "2026-09-24",
-      "pressureIndex": 55.5
+      "pressureIndex": 55.4
     },
     {
       "date": "2026-09-25",
-      "pressureIndex": 54.1
+      "pressureIndex": 54
     },
     {
       "date": "2026-09-28",
-      "pressureIndex": 68.6
+      "pressureIndex": 68.5
     },
     {
       "date": "2026-09-29",
@@ -1063,15 +1063,15 @@
     },
     {
       "date": "2026-10-02",
-      "pressureIndex": 61.8
+      "pressureIndex": 61.7
     },
     {
       "date": "2026-10-05",
-      "pressureIndex": 56.7
+      "pressureIndex": 56.6
     },
     {
       "date": "2026-10-06",
-      "pressureIndex": 57.8
+      "pressureIndex": 57.7
     },
     {
       "date": "2026-10-07",
@@ -1079,11 +1079,11 @@
     },
     {
       "date": "2026-10-08",
-      "pressureIndex": 67.4
+      "pressureIndex": 67.3
     },
     {
       "date": "2026-10-09",
-      "pressureIndex": 59.2
+      "pressureIndex": 59.1
     },
     {
       "date": "2026-10-12",
@@ -1091,7 +1091,7 @@
     },
     {
       "date": "2026-10-13",
-      "pressureIndex": 61.8
+      "pressureIndex": 61.7
     },
     {
       "date": "2026-10-14",
@@ -1099,23 +1099,23 @@
     },
     {
       "date": "2026-10-15",
-      "pressureIndex": 65.6
+      "pressureIndex": 65.5
     },
     {
       "date": "2026-10-16",
-      "pressureIndex": 64.5
+      "pressureIndex": 64.4
     },
     {
       "date": "2026-10-20",
-      "pressureIndex": 56.9
+      "pressureIndex": 56.8
     },
     {
       "date": "2026-10-21",
-      "pressureIndex": 68.2
+      "pressureIndex": 68.1
     },
     {
       "date": "2026-10-22",
-      "pressureIndex": 68.7
+      "pressureIndex": 68.6
     },
     {
       "date": "2026-10-23",
@@ -1127,7 +1127,7 @@
     },
     {
       "date": "2026-10-27",
-      "pressureIndex": 59.3
+      "pressureIndex": 59.2
     },
     {
       "date": "2026-10-28",
@@ -1135,11 +1135,11 @@
     },
     {
       "date": "2026-10-29",
-      "pressureIndex": 74.6
+      "pressureIndex": 74.5
     },
     {
       "date": "2026-10-30",
-      "pressureIndex": 70.4
+      "pressureIndex": 70.3
     },
     {
       "date": "2026-11-02",
@@ -1147,7 +1147,7 @@
     },
     {
       "date": "2026-11-03",
-      "pressureIndex": 62.1
+      "pressureIndex": 62
     },
     {
       "date": "2026-11-04",
@@ -1159,11 +1159,11 @@
     },
     {
       "date": "2026-11-06",
-      "pressureIndex": 56.9
+      "pressureIndex": 56.8
     },
     {
       "date": "2026-11-09",
-      "pressureIndex": 41.7
+      "pressureIndex": 41.6
     },
     {
       "date": "2026-11-10",
@@ -1171,11 +1171,11 @@
     },
     {
       "date": "2026-11-11",
-      "pressureIndex": 51.5
+      "pressureIndex": 51.4
     },
     {
       "date": "2026-11-12",
-      "pressureIndex": 44
+      "pressureIndex": 43.9
     },
     {
       "date": "2026-11-13",
@@ -1203,7 +1203,7 @@
     },
     {
       "date": "2026-11-23",
-      "pressureIndex": 51.1
+      "pressureIndex": 51
     },
     {
       "date": "2026-11-24",
@@ -1211,19 +1211,19 @@
     },
     {
       "date": "2026-11-25",
-      "pressureIndex": 57.3
+      "pressureIndex": 57.2
     },
     {
       "date": "2026-11-26",
-      "pressureIndex": 46.7
+      "pressureIndex": 46.6
     },
     {
       "date": "2026-11-27",
-      "pressureIndex": 60.5
+      "pressureIndex": 60.4
     },
     {
       "date": "2026-11-30",
-      "pressureIndex": 58.4
+      "pressureIndex": 58.3
     }
   ],
   "sources": [
